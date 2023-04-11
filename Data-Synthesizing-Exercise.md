@@ -7,13 +7,13 @@ Welcome to the Data-Synthesizing wiki!
 
 # Scope of Project #
 
-Given a data set, create an executive dashboard using SQL, Python and Tableau
+Given a [data set](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbERPelhtQVJ2Sjg2OHpiV01tZjFiRTdrUkpfUXxBQ3Jtc0trSmRXVkxwTC0yY3FVYnVLM0dFWVRfYmRlMkNOOExvZEVkSE44bWRXREdnZFVEaERtQjNCdFdLRlNWMjZEVXFXMXlSMDU0YWdFdkt2WkljSFN6ajRpTnJMUkJfbm45R3k5am95STZPTEZweHdZRmp1Yw&q=https%3A%2F%2Fwww.sqlservertutorial.net%2Fwp-content%2Fuploads%2FSQL-Server-Sample-Database.zip&v=1pHYKdyRvrw), create an executive dashboard using SQL, Python and Tableau
 
 # Step 1 #
 
 1. Using Azure Data Studio, create a new database called Bikestore
-2. Open and execute the create object query file
-3. Open and execute the load data query file
+2. Open and execute the create object query file found in the data set link
+3. Open and execute the load data query file found in the data set link
 4. Clean the data by only selecting the columns wanted from the multiple tables (USE SQL SELECT, FROM, JOIN, ON and GROUP BY) as shown in [my SQL code file](https://github.com/daniapenn/Data-Synthesizing/blob/main/SQL%20Code) 
 5. The table should look like this
 
