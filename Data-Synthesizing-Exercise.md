@@ -14,8 +14,8 @@ Given a data set, create an executive dashboard using SQL, Python and Tableau
 1. Using Azure Data Studio, create a new database called Bikestore
 2. Open and execute the create object query file
 3. Open and execute the load data query file
-4. Clean the data by only selecting the columns wanted from the multiple tables (USE SQL SELECT, FROM, JOIN, ON and GROUP BY) as shown in ...
-5. The table should look like ...
+4. Clean the data by only selecting the columns wanted from the multiple tables (USE SQL SELECT, FROM, JOIN, ON and GROUP BY) as shown in [my SQL code file](https://github.com/daniapenn/Data-Synthesizing/blob/main/SQL%20Code) 
+5. The table should look like this
 
 # Step 2 #
 
