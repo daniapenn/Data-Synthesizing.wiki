@@ -15,7 +15,7 @@ Given a [data set](https://www.youtube.com/redirect?event=video_description&redi
 2. Open and execute the create object query file found in the data set link
 3. Open and execute the load data query file found in the data set link
 4. Clean the data by only selecting the columns wanted from the multiple tables (USE SQL SELECT, FROM, JOIN, ON and GROUP BY) as shown in [my SQL code file](https://github.com/daniapenn/Data-Synthesizing/blob/main/SQL%20Code) 
-5. The table should look like this
+5. The table should have these [values](https://github.com/daniapenn/Data-Synthesizing/blob/main/Results.csv)
 
 # Step 2 #
 
@@ -29,6 +29,8 @@ Once in Excel, follow these steps:
 4. Create pivot tables for each metric that we want to show
 5. Create graphs for each pivot table
 6. Create filters using Slicers
+
+[Here is the final result in Excel](https://github.com/daniapenn/Data-Synthesizing/blob/main/Results.xlsx)
 
 # Step 3 #
 Now we want to recreate the same executive dashboard in Tableau that we have in Excel
