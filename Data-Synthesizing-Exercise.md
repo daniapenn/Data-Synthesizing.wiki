@@ -39,6 +39,12 @@ Now we want to recreate the same executive dashboard in Tableau that we have in 
 2. Create Worksheets with the same graphs created in Excel
 3. Create a Dashboard that contains all the worksheets
 
+[Here is the final result in Tableau](https://github.com/daniapenn/Data-Synthesizing/blob/main/Results.twbx)
+
+Please contact me at dania.pennimpede@mail.mcgill.ca if you are unable to view anything!
+
+
+
 
 
 
